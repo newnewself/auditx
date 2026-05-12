@@ -15,5 +15,5 @@ redis:
 admin:
   username: "admin"
   password: "admin123"
-  jwt_secret: "huangchengyu"
+  jwt_secret: "change-me-in-production"
   callback_secret: "shared-key-2026"
