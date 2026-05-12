@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+db:
+  host: "mysql"      # Docker 内用服务名
+  port: 3306
+  user: "root"
+  password: "root123"
+  database: "contentguard"
+
+redis:
+  host: "redis"      # Docker 内用服务名
+  port: 6379
+
+admin:
+  username: "admin"
+  password: "admin123"
+  jwt_secret: "huangchengyu"
+  callback_secret: "shared-key-2026"
